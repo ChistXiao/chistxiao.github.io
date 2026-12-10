@@ -3,7 +3,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const API = "https://www.moey.cn/yan/?type=json&form=all";
+// 一言接口（二次元 ACG 类型：a=动画 b=漫画 c=游戏，逗号分隔多选）
+const API = "https://www.moey.cn/yan/?type=json&form=a%2Cb%2Cc";
 const COUNT = 40;
 const OUT = path.join(__dirname, "..", "source", "home", "quotes.json");
 
